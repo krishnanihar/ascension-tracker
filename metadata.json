@@ -1,0 +1,7 @@
+{
+  "name": "Ascension Protocol Journal",
+  "description": "A voice-integrated journaling platform for nightly check-ins. Speak your thoughts, goals, and reflections, and an AI assistant will help you deepen your thinking and track your alignment over time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
